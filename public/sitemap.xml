@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://raheeljamal.vercel.app/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://raheeljamal.vercel.app/raheel_portrait_executive_enhanced.png</image:loc>
-      <image:title>Raheel Jamal - Software Developer & Automation Engineer</image:title>
-      <image:caption>Raheel Jamal, Solution Architect and Full-Stack Developer</image:caption>
-    </image:image>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://raheeljamal.vercel.app/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/software-development/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/website-development/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/business-automation/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/ai-integration/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/technical-support/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/projects/taskly/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/projects/system-architecture-designer/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://raheeljamal.vercel.app/projects/finflow/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
 </urlset>
