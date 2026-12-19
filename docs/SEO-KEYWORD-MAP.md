@@ -74,7 +74,17 @@ These are SERP examples, not a complete competitor census or proof of keyword vo
 - After GA4 is visible in the OpenSEO project, compare organic landing-page engagement and key events with GSC page/query demand. Then prioritize pages by demand, service fit, and evidence.
 - Quantitative keyword metrics can be added when keyword-research credits are available.
 
-## 6. Content and accuracy guardrails
+## 6. Phase 4 content delivered (20 December 2026)
+
+The SEO feature branch now includes:
+- Expanded service-page content for custom software, website development, workflow automation, AI integration and technical troubleshooting, with distinct scope guidance and enquiry prompts.
+- Expanded case studies for Taskly, System Architecture Designer and FinFlow, including product decisions, implementation context, limitations and contextual links. No unverified outcomes or customer metrics are claimed.
+- Two practical guides: [workflow automation scoping checklist](https://raheeljamal.vercel.app/guides/workflow-automation-checklist/) and [system architecture diagram guide](https://raheeljamal.vercel.app/guides/system-architecture-diagram/).
+- Contextual links from the homepage's crawlable fallback, relevant service/project pages and the XML sitemap.
+
+These URLs are implemented on the SEO feature branch and are not yet production URLs. They require a successful preview build and route/HTML validation before any production release.
+
+## 7. Content and accuracy guardrails
 
 - Keep the site English-first for both Pakistan and international remote clients.
 - Mention Karachi/Pakistan naturally where it helps establish context; do not generate duplicate country doorway pages.
