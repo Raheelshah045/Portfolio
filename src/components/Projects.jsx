@@ -188,6 +188,14 @@ export default function Projects() {
                       </span>
                     ))}
                   </div>
+                  {({ taskly: '/projects/taskly/', 'architecture-designer': '/projects/system-architecture-designer/', finflow: '/projects/finflow/' })[p.id] && (
+                    <a
+                      href={({ taskly: '/projects/taskly/', 'architecture-designer': '/projects/system-architecture-designer/', finflow: '/projects/finflow/' })[p.id]}
+                      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: '#9A5B32', fontSize: '0.82rem', fontWeight: 700, textDecoration: 'none', marginTop: '0.15rem' }}
+                    >
+                      Read project case study <ArrowUpRight size={14} />
+                    </a>
+                  )}
                 </div>
               </div>
 
