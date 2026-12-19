@@ -1,0 +1,98 @@
+# Portfolio SEO Roadmap
+
+## Project
+
+- Brand: Raheel Jamal
+- Website: https://raheeljamal.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/Raheel-Jamal-dev/
+- Repository: https://github.com/Raheelshah045/Portfolio
+- Primary language: English
+- Target markets: Pakistan and international remote clients
+- Audiences: businesses/organizations and individuals
+
+## Positioning
+
+An individual software and automation problem-solver who understands practical needs and builds websites, custom software, workflow automation, and useful AI integrations. Use real project evidence and clear scope. Do not present the portfolio as a large agency.
+
+Keep employment facts accurate: current banking role is ADC Operations Officer at United Bank Limited. Do not imply UBL endorsement or disclose confidential banking information. Do not invent clients, testimonials, credentials, project outcomes, pricing, or guarantees.
+
+## Phase plan
+
+### Phase 0 — Baseline and measurement
+- Connect Google Search Console and GA4 to the SEO workspace.
+- Verify Google Search Console ownership and sitemap submission.
+- Establish indexed-page, query, click, impression, CTR, country, device, and inquiry baselines.
+- Add Bing Webmaster Tools and verify sitemap access.
+
+### Phase 1 — Technical SEO foundation
+- Align homepage title, meta description, Open Graph and Twitter metadata with actual services.
+- Keep Person, WebSite and WebPage structured data accurate and consistent.
+- Make important content and navigation available to crawlers without depending solely on client-side JavaScript.
+- Validate rendered HTML, canonical URLs, robots directives, sitemap, image metadata, mobile experience, accessibility, and Core Web Vitals.
+- Preserve the current visual design while improving crawlability.
+
+### Phase 2 — Keyword research and intent mapping
+- Research Pakistan and selected international markets separately.
+- Prioritize high-fit service and problem-solving searches over broad, low-intent traffic.
+- Cluster terms by search intent and map each cluster to one page.
+- Validate demand, difficulty, and live SERPs before committing to page targets.
+
+Initial hypotheses only (not yet validated with volume/difficulty data):
+- Custom software and web application development.
+- Website development and website fixes.
+- Workflow and business-process automation.
+- Excel/reporting and repetitive-task automation.
+- AI integration and practical AI assistants.
+- Website/software troubleshooting and technical assistance.
+- Branded searches for Raheel Jamal and his projects.
+
+### Phase 3 — Site architecture
+Create focused, indexable pages only where research and genuine capability justify them:
+- Software development.
+- Website development and maintenance.
+- Workflow/business automation.
+- AI integration.
+- Technical assistance and software troubleshooting.
+- Project case studies.
+- About and contact.
+
+Use one strong English version for international audiences. Add genuinely useful Karachi/Pakistan context where relevant; do not create duplicate country pages or doorway pages.
+
+### Phase 4 — Content and on-page optimization
+- Write unique, useful service pages with scope, process, deliverables, constraints, examples, and FAQs.
+- Turn real projects into detailed case studies with problem, approach, technology, screenshots, outcome evidence, and links.
+- Publish a small number of original practical guides based on demonstrated experience.
+- Add internal links and clear inquiry paths.
+
+### Phase 5 — LinkedIn SEO
+- Align the public headline, About, Experience, Skills, Featured section, and profile URL with the website positioning.
+- Keep the current job title accurate.
+- Link the portfolio and strongest public projects.
+- Enable appropriate public-profile visibility and maintain a consistent professional identity.
+
+### Phase 6 — Authority and distribution
+- Earn relevant mentions through genuine project releases, technical communities, guest contributions, and professional profiles.
+- Build links to useful case studies and resources.
+- Avoid paid spam links, automated link schemes, and mass directory submissions.
+
+### Phase 7 — Measurement and iteration
+- Review Search Console query/page/country/device data monthly.
+- Monitor indexed pages, qualified inquiries, and conversion paths.
+- Refresh pages based on actual search intent and user questions.
+- Track branded visibility separately from non-branded service discovery.
+
+## Implementation status
+
+- Vercel automatic Git deployments: disabled using the supported `git.deploymentEnabled: false` configuration; live production domain retained.
+- Phase 1 work is being developed on `seo/phase-1-technical-foundation`.
+- Initial changes: homepage metadata and structured-data positioning corrected; sitemap last-modified date refreshed; hero role rotation aligned.
+- Preview build and rendered-crawl validation are required before merging.
+- No production SEO release or main-branch merge is authorized by this roadmap alone.
+
+## Validation rules
+
+- Never invent keyword volumes, rankings, traffic, testimonials, or outcomes.
+- Distinguish research hypotheses from measured data.
+- Keep public claims accurate and supported by portfolio evidence.
+- Do not expose confidential banking information or imply employer endorsement.
+- Preserve the existing visual identity unless a change is necessary for usability or crawlability.
