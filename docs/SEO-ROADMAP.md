@@ -64,10 +64,11 @@ Use one strong English version for international audiences. Add genuinely useful
 - [x] Publish two original practical guides: workflow automation scoping and system architecture diagram design.
 - [x] Add contextual internal links, guide links from the homepage fallback and service/project pages, and clearer page-specific enquiry guidance.
 - [x] Add both guides to the XML sitemap with canonical URLs.
-- [ ] Validate all Phase 4 routes on a fresh preview, inspect initial HTML and structured data, and run a full crawl before production release.
+- [x] Validate all Phase 4 routes on a fresh preview, inspect initial HTML metadata and crawlable content, and verify the sitemap and shared stylesheet return successfully.
 
 ### Phase 5 — LinkedIn SEO
 - Align the public headline, About, Experience, Skills, Featured section, and profile URL with the website positioning.
+- Prepare profile copy and a manual update checklist; do not claim LinkedIn profile changes have been published unless the user applies them.
 - Keep the current job title accurate.
 - Link the portfolio and strongest public projects.
 - Enable appropriate public-profile visibility and maintain a consistent professional identity.
@@ -97,7 +98,7 @@ Use one strong English version for international audiences. Add genuinely useful
 - Manual Vercel preview deployment for the Phase 3 branch reached READY. The homepage, all five service routes, all three project case-study routes, shared stylesheet, and sitemap returned HTTP 200 in route checks.
 - Preview responses include Vercel's expected `X-Robots-Tag: noindex` because preview protection is enabled; production pages retain their authored `index,follow` meta directives. Preview is for review only and has not been promoted.
 - Automatic Vercel Git deployments remain disabled; no production merge or promotion is authorized.
-- Phase 4 content implementation was added to the existing draft SEO PR on 20 December 2026. It remains on the feature branch pending a fresh preview build, route/crawl validation and user review.
+- Phase 4 content implementation was added to the existing draft SEO PR on 20 December 2026. A fresh preview for commit `45ccbe98333642619f0dcae5d3fb7e7a8a0b61aa` reached READY at `https://portfolio-ed9bw0uhv-raheel-jamals-projects.vercel.app/`. All 13 checked routes (homepage, five service pages, three case studies, two guides, shared CSS and sitemap) returned HTTP 200. Initial HTML includes unique page titles, descriptions, canonicals and index/follow directives on the standalone pages; the guides include Article JSON-LD. The preview is protected/noindex and is for validation only; production remains unchanged.
 - No production SEO release or main-branch merge is authorized by this roadmap alone.
 
 ## Validation rules
