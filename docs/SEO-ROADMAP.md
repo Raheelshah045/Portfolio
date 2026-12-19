@@ -46,6 +46,8 @@ Initial hypotheses only (not yet validated with volume/difficulty data):
 - Website/software troubleshooting and technical assistance.
 - Branded searches for Raheel Jamal and his projects.
 
+**Current Phase 2 discovery:** Search Console baseline and first SERP review are documented in [SEO-KEYWORD-MAP.md](./SEO-KEYWORD-MAP.md). The available GSC sample is primarily branded; service-intent queries have not yet surfaced. Search-volume and keyword-difficulty validation remains pending. GA4 is not currently visible to the OpenSEO project, so organic landing-page engagement and key-event data cannot yet be joined to GSC opportunities.
+
 ### Phase 3 — Site architecture
 Create focused, indexable pages only where research and genuine capability justify them:
 - Software development.
@@ -85,8 +87,11 @@ Use one strong English version for international audiences. Add genuinely useful
 
 - Vercel automatic Git deployments: disabled using the supported `git.deploymentEnabled: false` configuration; live production domain retained.
 - Phase 1 work is being developed on `seo/phase-1-technical-foundation`.
-- Initial changes: homepage metadata and structured-data positioning corrected; sitemap last-modified date refreshed; hero role rotation aligned.
-- Preview build and rendered-crawl validation are required before merging.
+- Initial changes: homepage metadata and structured-data positioning corrected; sitemap last-modified date refreshed; hero role rotation aligned; progressive HTML fallback added for crawler-visible content.
+- Latest Phase 1 preview deployment is READY and returns HTTP 200. It is a protected, noindex preview; production remains unchanged.
+- Google Search Console is connected to the SEO project. The homepage is indexed, robots are allowed, Google and declared canonicals match, and the last recorded Google crawl was 10 December 2026 (mobile crawler).
+- GA4 is not yet connected/visible to the SEO project. Reconnect or grant access to the correct GA4 property through the project's Integrations page before using engagement and key-event metrics.
+- Phase 2 discovery and keyword-cluster mapping are documented in `docs/SEO-KEYWORD-MAP.md`; volume and difficulty metrics remain unverified.
 - No production SEO release or main-branch merge is authorized by this roadmap alone.
 
 ## Validation rules
