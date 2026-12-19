@@ -3,12 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://raheeljamal.vercel.app/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://raheeljamal.vercel.app/raheel_portrait_executive_enhanced.png</image:loc>
-      <image:title>Raheel Jamal - Professional Executive Portrait</image:title>
+      <image:title>Raheel Jamal - Software Developer & Automation Engineer</image:title>
       <image:caption>Raheel Jamal, Solution Architect and Full-Stack Developer</image:caption>
     </image:image>
   </url>
