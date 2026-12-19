@@ -92,7 +92,9 @@ Use one strong English version for international audiences. Add genuinely useful
 - Phase 2 discovery and keyword-cluster mapping are documented in `docs/SEO-KEYWORD-MAP.md`; volume and difficulty metrics remain unverified.
 - Phase 3 implementation is now on the SEO branch: five service landing pages (`/software-development/`, `/website-development/`, `/business-automation/`, `/ai-integration/`, `/technical-support/`) and three project case studies (`/projects/taskly/`, `/projects/system-architecture-designer/`, `/projects/finflow/`).
 - Added shared responsive styles in `public/seo-pages.css`, a Services section and navigation entry in the React homepage, internal links from project cards, crawlable homepage fallback links, and sitemap entries for all eight new pages.
-- A manual Vercel preview deployment has been started for the Phase 3 branch because automatic Git deployments remain disabled. Build and route validation are pending; do not merge or promote to production until the preview is verified.
+- Manual Vercel preview deployment for the Phase 3 branch reached READY. The homepage, all five service routes, all three project case-study routes, shared stylesheet, and sitemap returned HTTP 200 in route checks.
+- Preview responses include Vercel's expected `X-Robots-Tag: noindex` because preview protection is enabled; production pages retain their authored `index,follow` meta directives. Preview is for review only and has not been promoted.
+- Automatic Vercel Git deployments remain disabled; no production merge or promotion is authorized.
 - No production SEO release or main-branch merge is authorized by this roadmap alone.
 
 ## Validation rules
