@@ -164,32 +164,45 @@
 </head>
 
 <body>
-  <!-- Semantic crawlable HTML fallback for search engine indexing before JavaScript hydration -->
-  <noscript>
-    <div style="font-family: sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; color: #1e293b;">
-      <h1>Raheel Jamal — Software Developer &amp; Automation Engineer</h1>
-      <p>
-        Software developer and automation engineer in Karachi, Pakistan, building websites, custom software, workflow automation and practical AI integrations for businesses and individuals in Pakistan and worldwide. Also an ADC Operations Officer and BS Computer Science student at SZABIST University.
-      </p>
-      <h2>Official Links &amp; Profiles</h2>
-      <ul>
-        <li><a href="https://www.linkedin.com/in/Raheel-Jamal-dev/">LinkedIn Profile</a></li>
-        <li><a href="https://github.com/Raheelshah045">GitHub Repositories</a></li>
-        <li><a href="mailto:syedraheelshah0318@gmail.com">syedraheelshah0318@gmail.com</a></li>
-      </ul>
-      <h2>Core Engineering Projects</h2>
-      <ul>
-        <li><strong>Taskly:</strong> Smart Task Planner with priority views, built with React, TypeScript, Vite, and Supabase.</li>
-        <li><strong>Almaas Online Quran Academy:</strong> Global educational portal serving international students.</li>
-        <li><strong>Attendance Management System:</strong> Role-based academic roster and student attendance tracking portal featuring an administrative dashboard and reporting tools.</li>
-        <li><strong>JARVIS AI Assistant:</strong> Voice-operated system automation interface.</li>
-      </ul>
-      <h2>Education &amp; Experience</h2>
-      <p>BS Computer Science at SZABIST University, Karachi (Sep 2025 - Ongoing).</p>
-      <p>ADC Operations Officer at United Bank Limited (UBL) (2026 - Present).</p>
-    </div>
-  </noscript>
-
+  <!-- Progressive HTML fallback: readable before React hydrates, then removed by App after mount. -->
+  <div id="seo-prerender" style="min-height:100vh;background:#04080F;color:#F8FAFC;font-family:Arial,Helvetica,sans-serif;">
+    <header style="max-width:1120px;margin:0 auto;padding:28px 24px;">
+      <a href="/" style="color:#F8FAFC;text-decoration:none;font-size:1.1rem;font-weight:800;">Raheel Jamal</a>
+    </header>
+    <main style="max-width:1120px;margin:0 auto;padding:36px 24px 72px;line-height:1.7;">
+      <p style="color:#C27838;font-size:.78rem;font-weight:700;letter-spacing:.12em;">SOFTWARE DEVELOPMENT · AUTOMATION · AI INTEGRATION</p>
+      <h1 style="font-size:clamp(2rem,5vw,3.8rem);line-height:1.12;margin:12px 0 18px;">Raheel Jamal — Software Developer &amp; Automation Engineer</h1>
+      <p style="max-width:760px;color:#CBD5E1;font-size:1.1rem;">I help individuals and organizations solve practical technology problems through website development, custom software, workflow automation, AI integrations, and software troubleshooting. Based in Karachi, Pakistan, and available for remote collaboration worldwide.</p>
+      <section aria-labelledby="seo-services" style="margin-top:42px;">
+        <h2 id="seo-services" style="font-size:1.65rem;">Technology solutions for people and businesses</h2>
+        <p style="color:#CBD5E1;">From a focused website or a custom web application to a repetitive business process that needs automation, I work to understand the problem and build a practical solution.</p>
+        <ul style="color:#CBD5E1;padding-left:22px;">
+          <li><strong>Website development:</strong> responsive websites, web applications, updates, and improvements.</li>
+          <li><strong>Custom software:</strong> practical tools, dashboards, portals, and workflow-specific applications.</li>
+          <li><strong>Workflow automation:</strong> reducing repetitive data entry, reporting, and manual process steps.</li>
+          <li><strong>AI integration:</strong> connecting useful AI capabilities to applications and existing workflows.</li>
+          <li><strong>Technical assistance:</strong> diagnosing and resolving website, application, and software issues within an agreed scope.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="seo-projects" style="margin-top:38px;">
+        <h2 id="seo-projects" style="font-size:1.65rem;">Selected software projects</h2>
+        <ul style="color:#CBD5E1;padding-left:22px;">
+          <li><a href="https://taskly-261.pages.dev/" style="color:#F8FAFC;">Taskly — Smart Task Planner</a>: a task management Progressive Web App built with React, TypeScript, Vite, and Supabase.</li>
+          <li><a href="https://github.com/Raheelshah045/System-Architecture-Designer" style="color:#F8FAFC;">System Architecture Designer</a>: an interactive workspace for designing and simulating system architectures.</li>
+          <li><a href="https://finflow-3-xpyy.onrender.com/" style="color:#F8FAFC;">FinFlow ERP</a>: a multi-tenant ERP project for finance, inventory, and business operations.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="seo-about" style="margin-top:38px;">
+        <h2 id="seo-about" style="font-size:1.65rem;">About Raheel Jamal</h2>
+        <p style="color:#CBD5E1;">I am a BS Computer Science student at SZABIST University and work in ADC Operations at United Bank Limited. My portfolio brings together software projects, practical automation ideas, and an interest in building technology that makes everyday work easier.</p>
+      </section>
+      <section aria-labelledby="seo-contact" style="margin-top:38px;">
+        <h2 id="seo-contact" style="font-size:1.65rem;">Discuss a technology problem</h2>
+        <p style="color:#CBD5E1;">Share what you are trying to build, improve, automate, or troubleshoot.</p>
+        <p><a href="mailto:syedraheelshah0318@gmail.com" style="color:#F8FAFC;">Contact Raheel Jamal</a> · <a href="https://www.linkedin.com/in/Raheel-Jamal-dev/" style="color:#F8FAFC;">LinkedIn</a> · <a href="https://github.com/Raheelshah045" style="color:#F8FAFC;">GitHub</a></p>
+      </section>
+    </main>
+  </div>
   <div id="root"></div>
 </body>
 
