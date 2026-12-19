@@ -59,10 +59,12 @@ Initial hypotheses only (not yet validated with volume/difficulty data):
 Use one strong English version for international audiences. Add genuinely useful Karachi/Pakistan context where relevant; do not create duplicate country pages or doorway pages.
 
 ### Phase 4 — Content and on-page optimization
-- Write unique, useful service pages with scope, process, deliverables, constraints, examples, and FAQs.
-- Turn real projects into detailed case studies with problem, approach, technology, screenshots, outcome evidence, and links.
-- Publish a small number of original practical guides based on demonstrated experience.
-- Add internal links and clear inquiry paths.
+- [x] Expand all five service pages with distinct buyer-intent content, scope, process, deliverables, constraints, examples and FAQs.
+- [x] Expand the Taskly, System Architecture Designer and FinFlow case studies with product decisions, implementation context, limitations and related service links; no unverified outcomes are claimed.
+- [x] Publish two original practical guides: workflow automation scoping and system architecture diagram design.
+- [x] Add contextual internal links, guide links from the homepage fallback and service/project pages, and clearer page-specific enquiry guidance.
+- [x] Add both guides to the XML sitemap with canonical URLs.
+- [ ] Validate all Phase 4 routes on a fresh preview, inspect initial HTML and structured data, and run a full crawl before production release.
 
 ### Phase 5 — LinkedIn SEO
 - Align the public headline, About, Experience, Skills, Featured section, and profile URL with the website positioning.
@@ -95,6 +97,7 @@ Use one strong English version for international audiences. Add genuinely useful
 - Manual Vercel preview deployment for the Phase 3 branch reached READY. The homepage, all five service routes, all three project case-study routes, shared stylesheet, and sitemap returned HTTP 200 in route checks.
 - Preview responses include Vercel's expected `X-Robots-Tag: noindex` because preview protection is enabled; production pages retain their authored `index,follow` meta directives. Preview is for review only and has not been promoted.
 - Automatic Vercel Git deployments remain disabled; no production merge or promotion is authorized.
+- Phase 4 content implementation was added to the existing draft SEO PR on 20 December 2026. It remains on the feature branch pending a fresh preview build, route/crawl validation and user review.
 - No production SEO release or main-branch merge is authorized by this roadmap alone.
 
 ## Validation rules
