@@ -20,6 +20,9 @@ export default function App() {
   const closeContact = () => setContactModalOpen(false);
 
   useEffect(() => {
+    // Remove the progressive HTML fallback after React has mounted.
+    document.getElementById('seo-prerender')?.remove();
+
     // Keyboard shortcut for Command Palette: Ctrl+K or Cmd+K
     const handleKeyDown = (e) => {
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
