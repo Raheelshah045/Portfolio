@@ -74,9 +74,13 @@ Use one strong English version for international audiences. Add genuinely useful
 - Enable appropriate public-profile visibility and maintain a consistent professional identity.
 
 ### Phase 6 — Authority and distribution
-- Earn relevant mentions through genuine project releases, technical communities, guest contributions, and professional profiles.
-- Build links to useful case studies and resources.
-- Avoid paid spam links, automated link schemes, and mass directory submissions.
+- Prioritize the public System Flows editor and its architecture-diagram guide as the main linkable assets.
+- Pursue relevant editorial inclusion in curated software-architecture tool directories, starting with Awesome Architecture Diagrams and Software Architecture Tools.
+- Prepare a factual GitHub contribution for architecture-tool lists, with the project affiliation disclosed and capabilities supported by the public repository README.
+- Publish useful technical walkthroughs and project releases on developer communities. Treat self-published posts as referral/discovery channels, not independent editorial endorsements.
+- Build links to useful case studies and resources only after the relevant portfolio URLs are live in production.
+- Avoid paid spam links, automated link schemes, mass directory submissions, fabricated reviews, and unsolicited bulk outreach.
+- Track prospect status, contact path, target asset, and outcome in `docs/SEO-AUTHORITY-OUTREACH.md`.
 
 ### Phase 7 — Measurement and iteration
 - Review Search Console query/page/country/device data monthly.
@@ -108,3 +112,13 @@ Use one strong English version for international audiences. Add genuinely useful
 - Keep public claims accurate and supported by portfolio evidence.
 - Do not expose confidential banking information or imply employer endorsement.
 - Preserve the existing visual identity unless a change is necessary for usability or crawlability.
+
+
+## Phase 6 research status (20 December 2026)
+
+- The strongest linkable asset is System Flows, the public visual workflow and system-architecture editor, supported by its public source repository and the planned portfolio case study / architecture guide.
+- Two highly relevant curated directories were verified: Awesome Architecture Diagrams (GitHub contribution process and explicit inclusion criteria) and Software Architecture Tools (a “Your favourite tool missing?” submission form). A third GitHub list, software-architecture-tools, explicitly welcomes contributions.
+- No external submission, outreach message, or third-party PR has been sent. Prospects and ready-to-personalize drafts are documented in `docs/SEO-AUTHORITY-OUTREACH.md`.
+- The portfolio case-study and guide URLs are implemented on the SEO branch only. Do not pitch those URLs until the PR is reviewed, merged and production deployment is explicitly approved. For now, use the live System Flows app and public source repository as evidence.
+- OpenSEO backlink/SERP metrics were unavailable because the connected account had only 1 credit remaining. No referring-domain counts, search volumes, ranking claims, or link acquisition results are asserted.
+- The Phase 6 work is documentation and outreach preparation only. Production remains unchanged and the SEO PR remains draft/unmerged.
