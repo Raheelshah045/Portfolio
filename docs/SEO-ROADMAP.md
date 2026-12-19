@@ -49,14 +49,12 @@ Initial hypotheses only (not yet validated with volume/difficulty data):
 **Current Phase 2 discovery:** Search Console baseline and first SERP review are documented in [SEO-KEYWORD-MAP.md](./SEO-KEYWORD-MAP.md). The available GSC sample is primarily branded; service-intent queries have not yet surfaced. Search-volume and keyword-difficulty validation remains pending. GA4 is not currently visible to the OpenSEO project, so organic landing-page engagement and key-event data cannot yet be joined to GSC opportunities.
 
 ### Phase 3 — Site architecture
-Create focused, indexable pages only where research and genuine capability justify them:
-- Software development.
-- Website development and maintenance.
-- Workflow/business automation.
-- AI integration.
-- Technical assistance and software troubleshooting.
-- Project case studies.
-- About and contact.
+- Create focused, indexable service pages for software development, website development, workflow automation, AI integration, and website/software troubleshooting.
+- Create individual project case studies for Taskly, System Architecture Designer, and FinFlow.
+- Link service pages from a dedicated Services section on the homepage and add a Services navigation item.
+- Link project cards to their detailed case studies and connect related services/projects with contextual internal links.
+- Give every page a unique title, meta description, canonical URL, semantic H1/H2 hierarchy, relevant JSON-LD, and a responsive standalone page layout.
+- Add every canonical page to the XML sitemap and link the pages from the crawlable homepage fallback.
 
 Use one strong English version for international audiences. Add genuinely useful Karachi/Pakistan context where relevant; do not create duplicate country pages or doorway pages.
 
@@ -92,6 +90,9 @@ Use one strong English version for international audiences. Add genuinely useful
 - Google Search Console is connected to the SEO project. The homepage is indexed, robots are allowed, Google and declared canonicals match, and the last recorded Google crawl was 10 December 2026 (mobile crawler).
 - GA4 is not yet connected/visible to the SEO project. Reconnect or grant access to the correct GA4 property through the project's Integrations page before using engagement and key-event metrics.
 - Phase 2 discovery and keyword-cluster mapping are documented in `docs/SEO-KEYWORD-MAP.md`; volume and difficulty metrics remain unverified.
+- Phase 3 implementation is now on the SEO branch: five service landing pages (`/software-development/`, `/website-development/`, `/business-automation/`, `/ai-integration/`, `/technical-support/`) and three project case studies (`/projects/taskly/`, `/projects/system-architecture-designer/`, `/projects/finflow/`).
+- Added shared responsive styles in `public/seo-pages.css`, a Services section and navigation entry in the React homepage, internal links from project cards, crawlable homepage fallback links, and sitemap entries for all eight new pages.
+- A manual Vercel preview deployment has been started for the Phase 3 branch because automatic Git deployments remain disabled. Build and route validation are pending; do not merge or promote to production until the preview is verified.
 - No production SEO release or main-branch merge is authorized by this roadmap alone.
 
 ## Validation rules
