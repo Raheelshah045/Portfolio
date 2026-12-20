@@ -83,10 +83,17 @@ Use one strong English version for international audiences. Add genuinely useful
 - Track prospect status, contact path, target asset, and outcome in `docs/SEO-AUTHORITY-OUTREACH.md`.
 
 ### Phase 7 — Measurement and iteration
-- Review Search Console query/page/country/device data monthly.
-- Monitor indexed pages, qualified inquiries, and conversion paths.
-- Refresh pages based on actual search intent and user questions.
-- Track branded visibility separately from non-branded service discovery.
+- [x] Capture a current three-month Search Console baseline by query, page, country and device.
+- [x] Inspect the homepage and nine planned service/project/guide URLs for Google index status.
+- [x] Confirm whether GA4 is connected and whether an eligible property is selectable.
+- [x] Document monthly KPIs, comparison rules, lead-event recommendations and release-gated next actions in `docs/SEO-MEASUREMENT-PLAN.md`.
+- [ ] Connect the correct GA4 account/property and test real lead/contact events.
+- [ ] Release approved SEO pages to production, then re-inspect live URLs and sitemap.
+- [ ] Review GSC after 28 complete post-release days and again at 90 days.
+- [ ] Refresh pages based on actual search intent and user questions.
+- [ ] Track branded visibility separately from non-branded service discovery.
+
+**Phase 7 baseline (20 December 2026):** For 17 September–17 December 2026, the homepage recorded 135 impressions, 13 clicks, 9.63% CTR and average position 11.8. The visible query rows were mostly branded or unrelated project/domain searches; no clear service-intent query surfaced. Pakistan generated 52 impressions / 12 clicks; the USA 47 / 0. The homepage is indexed, but the nine planned new URLs are currently unknown to Google because they remain branch-only. GA4 is not connected and no account/property is available to select. Full baseline, caveats and next actions are in `docs/SEO-MEASUREMENT-PLAN.md`.
 
 ## Implementation status
 
@@ -122,3 +129,15 @@ Use one strong English version for international audiences. Add genuinely useful
 - The portfolio case-study and guide URLs are implemented on the SEO branch only. Do not pitch those URLs until the PR is reviewed, merged and production deployment is explicitly approved. For now, use the live System Flows app and public source repository as evidence.
 - OpenSEO backlink/SERP metrics were unavailable because the connected account had only 1 credit remaining. No referring-domain counts, search volumes, ranking claims, or link acquisition results are asserted.
 - The Phase 6 work is documentation and outreach preparation only. Production remains unchanged and the SEO PR remains draft/unmerged.
+
+
+## Phase 7 research status (20 December 2026)
+
+- Search Console final-data window: 2026-09-17 to 2026-12-17.
+- Homepage: 135 impressions, 13 clicks, 9.63% CTR, average position 11.8.
+- Top visible query “raheel jamal”: 58 impressions, 12 clicks, 20.69% CTR, average position 5.8. No clear service-intent query surfaced in the returned visible rows.
+- Country sample: Pakistan 52 impressions / 12 clicks; USA 47 / 0; UK 6 / 0; India 11 / 0.
+- URL Inspection: homepage submitted and indexed; nine planned new URLs returned “URL is unknown to Google”. These pages are implemented on the SEO branch only and are not yet released to production.
+- GA4: not connected; connected Google account list returned no available accounts/properties. User must connect the correct Google account on the OpenSEO Integrations page before GA4 reporting can begin.
+- The earlier crawl audit did not render JavaScript and reported zero words; it is not a post-release audit. Re-run a rendered audit only after production release.
+- No credit-consuming keyword/backlink research or new paid audit was run. No production deployment, main-branch merge, or live website changes were made.
