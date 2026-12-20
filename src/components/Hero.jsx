@@ -27,7 +27,7 @@ export default function Hero({ onOpenContact }) {
     'Software Developer',
     'Full-Stack Developer',
     'Automation Engineer',
-    'Solution Architect',
+    'Software Solutions Developer',
     'AI Integration Specialist'
   ], []);
 

@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Approach from './components/Approach';
 import Projects from './components/Projects';
+import Services from './components/Services';
 import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Education from './components/Education';
@@ -20,6 +21,9 @@ export default function App() {
   const closeContact = () => setContactModalOpen(false);
 
   useEffect(() => {
+    // Remove the progressive HTML fallback after React has mounted.
+    document.getElementById('seo-prerender')?.remove();
+
     // Keyboard shortcut for Command Palette: Ctrl+K or Cmd+K
     const handleKeyDown = (e) => {
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
@@ -61,6 +65,7 @@ export default function App() {
         <Hero onOpenContact={openContact} />
         <About />
         <Approach />
+        <Services />
         <Projects />
         <Skills />
         <Experience />

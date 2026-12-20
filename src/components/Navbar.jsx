@@ -6,6 +6,7 @@ import { INFO } from '../data/info';
 const NAV_ITEMS = [
   { label: 'About', id: 'about' },
   { label: 'Approach', id: 'approach' },
+  { label: 'Services', id: 'services' },
   { label: 'Projects', id: 'projects' },
   { label: 'Skills', id: 'skills' },
   { label: 'Experience', id: 'experience' },
