@@ -11,15 +11,17 @@ export default function Projects() {
 
   const categories = ['All', 'Software', 'AI & Automation', 'Client Applications', 'Design Engineering'];
 
+  const projectOrder = ['architecture-designer', 'finflow', 'taskly', 'jarvis', 'attendance', 'almaas', 'woodart', 'banking-dashboard'];
+  const orderedProjects = [...PROJ].sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id));
   const filteredProjects = selectedCategory === 'All'
-    ? PROJ
-    : PROJ.filter(p => p.category === selectedCategory);
+    ? orderedProjects
+    : orderedProjects.filter(p => p.category === selectedCategory);
 
   return (
     <Section id="projects">
       <SectionTitle
-        subtitle="VERIFIED PRODUCTION SYSTEMS & INTERACTIVE SOLUTIONS"
-        title="Selected Work & Engineering"
+        subtitle="SOFTWARE PRODUCTS, AUTOMATION & DIGITAL SYSTEMS"
+        title="Selected Projects"
       />
 
       {/* Category Filter Pills (Swipeable on Mobile / Centered on Desktop) */}
