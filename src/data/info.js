@@ -372,7 +372,7 @@ export const EDU = [
     yr: "Completed",
     icon: "📿",
     logo: "/logos/madrasa.png",
-    desc: "Completed memorization of the Holy Quran with proper Tajweed and recitation techniques."
+    desc: "Completed Quran memorization with Tajweed and recitation practice."
   },
   {
     deg: "FSC Pre-Medical",
