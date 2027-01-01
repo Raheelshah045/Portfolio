@@ -21,7 +21,7 @@ export default function ContactForm({ isModal = false, onSuccess }) {
   const [statusMessage, setStatusMessage] = useState('');
   const [validationErrors, setValidationErrors] = useState({});
 
-  const endpoint = process.env.REACT_APP_CONTACT_ENDPOINT || 'https://formsubmit.co/ajax/syedraheelshah0318@gmail.com';
+  const endpoint = '/api/contact';
 
   const validate = () => {
     const errors = {};
@@ -60,56 +60,28 @@ export default function ContactForm({ isModal = false, onSuccess }) {
     setStatusMessage('');
 
     try {
-      const siteUrl = 'https://raheeljamal.vercel.app/';
-
-      // FormSubmit's AJAX endpoint expects FormData. Sending JSON with an
-      // application/json header triggers a CORS preflight that can fail in browsers.
-      const payload = new FormData();
-      payload.append('name', formData.name.trim());
-      payload.append('email', formData.email.trim());
-      payload.append(
-        '_subject',
-        formData.subject.trim()
-          ? `[Portfolio Inquiry] ${formData.subject.trim()}`
-          : `[Portfolio Inquiry] from ${formData.name.trim()}`
-      );
-      payload.append('message', formData.message.trim());
-      payload.append('_captcha', 'false');
-      payload.append('_template', 'table');
-      payload.append('_url', siteUrl);
-
       const response = await fetch(endpoint, {
         method: 'POST',
-        headers: { Accept: 'application/json' },
-        body: payload
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          subject: formData.subject.trim(),
+          message: formData.message.trim(),
+          website: e.currentTarget.elements.website?.value || '',
+          page: window.location.href
+        })
       });
 
       const data = await response.json().catch(() => ({}));
-      const responseMessage = typeof data.message === 'string' ? data.message : '';
-
-      if (
-        data.success === 'false' &&
-        /activation|activate|confirm/i.test(responseMessage)
-      ) {
-        setStatus('error');
-        setStatusMessage(
-          'Email activation is required before messages can be delivered. Please check the inbox of the portfolio owner for FormSubmit’s activation email.'
-        );
-        return;
-      }
-
-      if (response.ok && (data.success === 'true' || data.success === true)) {
+      if (response.ok && data.success === true) {
         setStatus('success');
-        setStatusMessage(`Thank you, ${formData.name.trim()}! Your inquiry has been sent successfully. I'll review your message and get back to you if a response is needed.`);
+        setStatusMessage('Thank you, ' + formData.name.trim() + '! Your inquiry has been sent successfully. I will review your message and get back to you if a response is needed.');
         setFormData({ name: '', email: '', subject: '', message: '' });
         setValidationErrors({});
         if (onSuccess) onSuccess();
       } else {
-        setStatus('error');
-        setStatusMessage(
-          responseMessage ||
-          `The email service returned an error (HTTP ${response.status}). Please try again or contact me directly by email/WhatsApp.`
-        );
+        throw new Error(data.error || 'The contact service returned an error (HTTP ' + response.status + ').');
       }
     } catch (err) {
       console.error('Portfolio contact form submission failed:', err);
@@ -131,6 +103,7 @@ export default function ContactForm({ isModal = false, onSuccess }) {
 
   return (
     <form onSubmit={handleSubmit} noValidate style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem' }}>
+      <input type="text" name="website" tabIndex="-1" autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-10000px', width: '1px', height: '1px', overflow: 'hidden' }} />
       {/* Name & Email Row */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
         <div>
