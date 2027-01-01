@@ -119,12 +119,12 @@ export default function Experience() {
                     {e.logo && (
                       <div
                         style={{
-                          width: '48px',
-                          height: '48px',
-                          borderRadius: '50%',
+                          width: e.company?.includes('United Bank Limited') ? '112px' : '48px',
+                          height: e.company?.includes('United Bank Limited') ? '64px' : '48px',
+                          borderRadius: e.company?.includes('United Bank Limited') ? '10px' : '50%',
                           backgroundColor: '#FFFFFF',
                           border: '1px solid rgba(24, 24, 27, 0.1)',
-                          padding: e.logo.includes('szabist') || e.logo.includes('gssc') ? '0' : '4px',
+                          padding: e.company?.includes('United Bank Limited') ? '5px' : (e.logo.includes('szabist') || e.logo.includes('gssc') ? '0' : '4px'),
                           overflow: 'hidden',
                           display: 'flex',
                           alignItems: 'center',
@@ -141,7 +141,8 @@ export default function Experience() {
                           style={{
                             width: '100%',
                             height: '100%',
-                            objectFit: e.logo.includes('szabist') || e.logo.includes('gssc') ? 'cover' : 'contain'
+                            objectFit: 'contain',
+                            objectPosition: 'center'
                           }}
                         />
                       </div>
