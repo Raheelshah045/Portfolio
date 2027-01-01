@@ -6,9 +6,9 @@ export const INFO = {
     "AI Integration",
     "Educator"
   ],
-  tagline: "Software Developer • Automation Engineer • AI Integration",
-  summary: "I build software products, intelligent automation workflows, and resilient digital solutions while pursuing a BS in Computer Science.",
-  bio: "I build software, workflow automation, and practical AI-powered solutions while pursuing a BS in Computer Science at SZABIST and working in ADC Operations at UBL.",
+  tagline: "Software Development • Intelligent Automation • AI Integration",
+  summary: "I build practical software products, intelligent automation workflows, and AI-powered solutions while pursuing a BS in Computer Science.",
+  bio: "I build practical software products, workflow automation, and AI-powered solutions. Alongside my BS in Computer Science at SZABIST, I work in ADC Operations at UBL, bringing an operational perspective to technology and problem-solving.",
   email: "syedraheelshah0318@gmail.com",
   phone: "+923110338480",
   location: "Karachi, Pakistan",
@@ -141,7 +141,7 @@ export const PROJ = [
       "Full offline support and PWA installable manifest",
       "Dynamic view filtering (Today, Upcoming, Completed)",
       "Instant debounced search and priority color tags",
-      "Deployed on Cloudflare Pages with sub-second TTFB"
+      "Deployed on Cloudflare Pages"
     ]
   },
   {
@@ -226,7 +226,7 @@ export const PROJ = [
       "Offline and online intent parsing with customized wake-word detection",
       "Automated system-level controls: audio levels, media, window management",
       "Modular command handler architecture allowing custom skill extensions",
-      "Sub-400ms voice intent processing latency"
+      "Modular voice intent processing and command handling"
     ]
   },
   {
@@ -289,7 +289,7 @@ export const PROJ = [
       "Next.js image optimization delivering crisp visual assets with minimal bandwidth",
       "Responsive bespoke product showroom with category filters",
       "Custom commission request workflow with inquiry capture",
-      "Deployed to Vercel with 100/100 Lighthouse performance metrics"
+      "Deployed to Vercel with a responsive, image-led product showcase"
     ]
   }
 ];
