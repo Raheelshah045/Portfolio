@@ -163,7 +163,7 @@ export default function ContactModal({ isOpen, onClose }) {
             {/* Modal Body */}
             <div style={{ padding: '1.5rem' }}>
               <p style={{ color: '#52525B', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '1.25rem' }}>
-                Have an engineering inquiry, software project, or automation challenge? Send your details below and I will get back to you within 24 hours.
+                Have an engineering inquiry, software project, or automation challenge? Send your details below and I'll review your inquiry.
               </p>
 
               <ContactForm isModal={true} />
