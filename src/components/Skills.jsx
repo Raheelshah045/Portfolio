@@ -20,8 +20,8 @@ export default function Skills() {
   return (
     <Section id="skills">
       <SectionTitle
-        subtitle="GROUNDED TECHNICAL COMPETENCIES WITHOUT FAKE PERCENTAGE BARS"
-        title="Technical Capabilities & Tooling"
+        subtitle="TOOLS AND SKILLS APPLIED ACROSS PROJECTS, STUDY & OPERATIONS"
+        title="Skills & Technical Expertise"
       />
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
@@ -39,6 +39,8 @@ export default function Skills() {
             scrollbarWidth: 'none'
           }}
           className="md:justify-center"
+          role="group"
+          aria-label="Skill categories"
         >
           {SKILL_GROUPS.map((group) => {
             const Icon = ICON_MAP[group.icon] || Code;
@@ -46,10 +48,12 @@ export default function Skills() {
             return (
               <button
                 key={group.id}
+                type="button"
                 onClick={() => {
                   setActiveTab(group.id);
                   setSelectedSkill(group.skills[0]);
                 }}
+                aria-pressed={isActive}
                 style={{
                   display: 'flex',
                   alignItems: 'center',
@@ -117,10 +121,15 @@ export default function Skills() {
               {activeGroup.skills.map((skill) => {
                 const isSelected = selectedSkill?.name === skill.name;
                 return (
-                  <div
+                  <button
                     key={skill.name}
+                    type="button"
                     onClick={() => setSelectedSkill(skill)}
+                    aria-pressed={isSelected}
                     style={{
+                      width: '100%',
+                      textAlign: 'left',
+                      font: 'inherit',
                       padding: '1rem',
                       borderRadius: '0.75rem',
                       background: isSelected ? 'rgba(24, 24, 27, 0.06)' : 'rgba(255, 255, 255, 0.6)',
@@ -161,7 +170,7 @@ export default function Skills() {
                         {skill.level}
                       </span>
                     </div>
-                  </div>
+                  </button>
                 );
               })}
             </div>
