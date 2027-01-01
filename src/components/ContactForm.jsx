@@ -93,7 +93,7 @@ export default function ContactForm({ isModal = false, onSuccess }) {
         }
 
         setStatus('success');
-        setStatusMessage(`Thank you, ${formData.name.trim()}! Your inquiry has been sent successfully. I will review and reply within 24 hours.`);
+        setStatusMessage(`Thank you, ${formData.name.trim()}! Your inquiry has been sent successfully. I'll review your message and get back to you if a response is needed.`);
         setFormData({ name: '', email: '', subject: '', message: '' });
         setValidationErrors({});
         if (onSuccess) onSuccess();
@@ -132,6 +132,9 @@ export default function ContactForm({ isModal = false, onSuccess }) {
             id={`contact-name-${isModal ? 'modal' : 'inline'}`}
             type="text"
             name="name"
+            autoComplete="name"
+            required
+            aria-invalid={Boolean(validationErrors.name)}
             placeholder="e.g. Sarah Miller"
             value={formData.name}
             onChange={handleInputChange}
@@ -169,6 +172,9 @@ export default function ContactForm({ isModal = false, onSuccess }) {
             id={`contact-email-${isModal ? 'modal' : 'inline'}`}
             type="email"
             name="email"
+            autoComplete="email"
+            required
+            aria-invalid={Boolean(validationErrors.email)}
             placeholder="name@company.com"
             value={formData.email}
             onChange={handleInputChange}
@@ -240,6 +246,8 @@ export default function ContactForm({ isModal = false, onSuccess }) {
         <textarea
           id={`contact-message-${isModal ? 'modal' : 'inline'}`}
           name="message"
+          required
+          aria-invalid={Boolean(validationErrors.message)}
           rows={isModal ? 3 : 4}
           placeholder="Describe your project, timeline, or engineering inquiry..."
           value={formData.message}
