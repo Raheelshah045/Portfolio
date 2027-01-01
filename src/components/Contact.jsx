@@ -57,7 +57,7 @@ export default function Contact() {
               Let's discuss opportunities
             </h3>
             <p style={{ color: '#52525B', fontSize: '0.96rem', lineHeight: 1.7, margin: 0 }}>
-              Whether you have a software development project, an automated pipeline requirement, or want to discuss engineering roles, my inbox is open. I respond within 24 hours.
+              Whether you have a software development project, an automated pipeline requirement, or want to discuss engineering roles, my inbox is open. You can also reach me directly by email or WhatsApp.
             </p>
           </div>
 
