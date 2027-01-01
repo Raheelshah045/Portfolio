@@ -309,48 +309,48 @@ export const SKILL_GROUPS = [
     id: "software",
     category: "Software & Web Engineering",
     icon: "Code",
-    summary: "Production web applications, component architecture, and full-stack software development.",
+    summary: "Frontend and backend technologies used to build and improve practical web applications.",
     skills: [
-      { name: "JavaScript & TypeScript", level: "Proficient", desc: "Modern ES6+, strict typing, async/await, DOM APIs" },
-      { name: "React & Vite", level: "Advanced", desc: "Component architecture, state hooks, responsive single-page apps" },
-      { name: "Node.js & Express", level: "Proficient", desc: "RESTful API services, backend routing, middleware pipelines" },
-      { name: "HTML5 & CSS3 Architecture", level: "Advanced", desc: "Semantic layout, 8px grid system, accessible responsive design" },
-      { name: "Java Programming", level: "Core Academic", desc: "Object-oriented programming, data structures, algorithms at SZABIST" }
+      { name: "JavaScript & TypeScript", level: "Applied", desc: "Used in interactive web applications, typed components, asynchronous logic, and browser-side functionality." },
+      { name: "React & Vite", level: "Applied", desc: "Used to build component-based interfaces, manage UI state, and develop responsive web applications." },
+      { name: "Node.js & Express", level: "Applied", desc: "Used for server-side application logic, routing, API endpoints, and backend integration." },
+      { name: "HTML5 & CSS3", level: "Applied", desc: "Semantic page structure, responsive layouts, styling systems, and accessible interface patterns." },
+      { name: "Java Programming", level: "Academic", desc: "Object-oriented programming, core language concepts, data structures, and algorithmic problem-solving." }
     ]
   },
   {
     id: "automation",
     category: "Automation & AI Workflows",
     icon: "Cpu",
-    summary: "Building scripts, voice assistants, and automation bots to streamline repetitive tasks.",
+    summary: "Practical scripting, browser automation, and AI-enabled workflows explored through development projects.",
     skills: [
-      { name: "Python Scripting", level: "Proficient", desc: "Automation scripts, file processing, data workflows" },
-      { name: "Workflow Automation", level: "Applied", desc: "Task scheduling, process optimization, end-to-end bots" },
-      { name: "Playwright Automation", level: "Applied", desc: "Headless browser automation, testing pipelines, screen capture" },
-      { name: "AI Integration", level: "Applied", desc: "Speech recognition, NLP voice pipelines, API-driven AI solutions" }
+      { name: "Python Scripting", level: "Applied", desc: "Used for scripting, file handling, workflow experiments, and the JARVIS voice-assistant project." },
+      { name: "Workflow Automation", level: "Applied", desc: "Breaking repeatable tasks into structured steps and exploring ways to reduce manual handling." },
+      { name: "Playwright", level: "Working Knowledge", desc: "Browser automation and repeatable interaction flows for testing and operational tasks." },
+      { name: "AI Integration", level: "Applied", desc: "Exploring speech recognition, natural-language workflows, and API-based AI capabilities in software projects." }
     ]
   },
   {
     id: "fintech",
     category: "Banking & Operations",
     icon: "Briefcase",
-    summary: "Professional financial operations experience applied directly to high-trust software requirements.",
+    summary: "Banking operations knowledge that informs practical thinking about transaction workflows, controls, and system changes.",
     skills: [
-      { name: "ADC Operations", level: "Active Role", desc: "Alternate Delivery Channels operational oversight at UBL" },
-      { name: "Card Operations", level: "Specialized", desc: "International card processing rails, transaction reconciliation" },
-      { name: "UAT & Change Requests", level: "Specialized", desc: "User Acceptance Testing, system enhancement CRs and BRDs" },
-      { name: "Operational Monitoring", level: "Active Role", desc: "Real-time process monitoring, cross-functional coordination" }
+      { name: "ADC Operations", level: "Role Experience", desc: "Current operational experience supporting Alternate Delivery Channels at UBL." },
+      { name: "Card Operations", level: "Role Experience", desc: "Exposure to card operations and transaction-related operational workflows." },
+      { name: "UAT & Change Requests", level: "Role Experience", desc: "Contributing to User Acceptance Testing, change requests, and business requirements documentation." },
+      { name: "Operational Monitoring", level: "Role Experience", desc: "Monitoring operational workflows and coordinating with relevant teams to address issues." }
     ]
   },
   {
     id: "creative",
     category: "Design, Marketing & Media",
     icon: "Palette",
-    summary: "Crafting intentional visual identities, digital marketing presence, and multimedia production.",
+    summary: "Supporting digital products with visual design, search optimization, and multimedia content skills.",
     skills: [
-      { name: "Adobe Photoshop & Illustrator", level: "Advanced", desc: "Vector brand marks, marketing assets, photo editing" },
-      { name: "SEO & Keyword Strategy", level: "Proficient", desc: "Technical SEO, on-page optimization, competitor analysis" },
-      { name: "Video Production", level: "Proficient", desc: "Premiere Pro, Filmora, motion sequencing, product demos" }
+      { name: "Photoshop & Illustrator", level: "Applied", desc: "Creating and editing visual assets, brand materials, and marketing graphics." },
+      { name: "SEO & Keyword Strategy", level: "Applied", desc: "Keyword research, on-page improvements, technical checks, and competitor review for websites." },
+      { name: "Video Editing", level: "Applied", desc: "Editing and sequencing video content using tools including Premiere Pro and Filmora." }
     ]
   }
 ];
