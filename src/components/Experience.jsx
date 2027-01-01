@@ -18,16 +18,17 @@ export default function Experience() {
   return (
     <Section id="experience">
       <SectionTitle
-        subtitle="VERIFIED ENTERPRISE OPERATIONS & PROFESSIONAL LEADERSHIP"
-        title="Experience & Career Journey"
+        subtitle="BANKING OPERATIONS • DIGITAL PROJECTS • EDUCATION"
+        title="Professional Experience"
       />
 
       {/* Filter Selector */}
-      <div style={{ display: 'flex', justifyContent: 'center', gap: '0.6rem', marginBottom: '2.5rem', flexWrap: 'wrap' }}>
+      <div role="group" aria-label="Filter professional experience" style={{ display: 'flex', justifyContent: 'center', gap: '0.6rem', marginBottom: '2.5rem', flexWrap: 'wrap' }}>
         {['All', 'Fintech & Banking', 'Digital & Creative', 'Education & Teaching'].map((type) => (
           <button
             key={type}
             onClick={() => setFilter(type)}
+            aria-pressed={filter === type}
             style={{
               padding: '0.45rem 1.15rem',
               borderRadius: '9999px',
@@ -49,6 +50,7 @@ export default function Experience() {
 
       {/* Timeline Container */}
       <div
+        aria-label="Professional experience timeline"
         style={{
           maxWidth: '56rem',
           margin: '0 auto',
@@ -133,7 +135,9 @@ export default function Experience() {
                       >
                         <img
                           src={e.logo}
-                          alt={company}
+                          alt={`${company} logo`}
+                          loading="lazy"
+                          decoding="async"
                           style={{
                             width: '100%',
                             height: '100%',
