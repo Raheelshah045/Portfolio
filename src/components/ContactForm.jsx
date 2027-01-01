@@ -62,36 +62,43 @@ export default function ContactForm({ isModal = false, onSuccess }) {
     try {
       const siteUrl = 'https://raheeljamal.vercel.app/';
 
+      // FormSubmit's AJAX endpoint expects FormData. Sending JSON with an
+      // application/json header triggers a CORS preflight that can fail in browsers.
+      const payload = new FormData();
+      payload.append('name', formData.name.trim());
+      payload.append('email', formData.email.trim());
+      payload.append(
+        '_subject',
+        formData.subject.trim()
+          ? `[Portfolio Inquiry] ${formData.subject.trim()}`
+          : `[Portfolio Inquiry] from ${formData.name.trim()}`
+      );
+      payload.append('message', formData.message.trim());
+      payload.append('_captcha', 'false');
+      payload.append('_template', 'table');
+      payload.append('_url', siteUrl);
+
       const response = await fetch(endpoint, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify({
-          name: formData.name.trim(),
-          email: formData.email.trim(),
-          _subject: formData.subject.trim()
-            ? `[Portfolio Inquiry] ${formData.subject.trim()}`
-            : `[Portfolio Inquiry] from ${formData.name.trim()}`,
-          message: formData.message.trim(),
-          _captcha: 'false',
-          _template: 'table',
-          _url: siteUrl,
-          _next: siteUrl
-        })
+        headers: { Accept: 'application/json' },
+        body: payload
       });
 
       const data = await response.json().catch(() => ({}));
+      const responseMessage = typeof data.message === 'string' ? data.message : '';
 
-      if (response.ok && (data.success === 'true' || data.success === true || response.status === 200)) {
-        // If FormSubmit indicates first-time activation needed
-        if (data.success === 'false' && typeof data.message === 'string' && data.message.includes('Activation')) {
-          setStatus('error');
-          setStatusMessage('Endpoint setup notice: An activation confirmation was dispatched to the portfolio owner to activate direct inbox routing. Please reach out via direct email or WhatsApp in the meantime.');
-          return;
-        }
+      if (
+        data.success === 'false' &&
+        /activation|activate|confirm/i.test(responseMessage)
+      ) {
+        setStatus('error');
+        setStatusMessage(
+          'Email activation is required before messages can be delivered. Please check the inbox of the portfolio owner for FormSubmit’s activation email.'
+        );
+        return;
+      }
 
+      if (response.ok && (data.success === 'true' || data.success === true)) {
         setStatus('success');
         setStatusMessage(`Thank you, ${formData.name.trim()}! Your inquiry has been sent successfully. I'll review your message and get back to you if a response is needed.`);
         setFormData({ name: '', email: '', subject: '', message: '' });
@@ -99,12 +106,17 @@ export default function ContactForm({ isModal = false, onSuccess }) {
         if (onSuccess) onSuccess();
       } else {
         setStatus('error');
-        const errText = data.message || `Server responded with status ${response.status}. Please reach out via WhatsApp or direct email.`;
-        setStatusMessage(errText);
+        setStatusMessage(
+          responseMessage ||
+          `The email service returned an error (HTTP ${response.status}). Please try again or contact me directly by email/WhatsApp.`
+        );
       }
     } catch (err) {
+      console.error('Portfolio contact form submission failed:', err);
       setStatus('error');
-      setStatusMessage('Network request failed. Please check your internet connection or reach out directly via email/WhatsApp.');
+      setStatusMessage(
+        'We could not connect to the email service. Please try again, or contact me directly by email/WhatsApp.'
+      );
     }
   };
 
