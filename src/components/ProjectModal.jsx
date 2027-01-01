@@ -42,6 +42,9 @@ export default function ProjectModal({ project, onClose }) {
         onClick={onClose}
       >
         <motion.div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="project-modal-title"
           initial={{ opacity: 0, scale: 0.96, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.96, y: 20 }}
@@ -85,9 +88,9 @@ export default function ProjectModal({ project, onClose }) {
                   letterSpacing: '0.06em'
                 }}
               >
-                PROJECT ARCHITECTURE & DEEP DIVE
+                PROJECT OVERVIEW & BUILD NOTES
               </span>
-              <h2 style={{ fontSize: '1.5rem', fontWeight: 800, color: '#18181B', margin: 0 }}>
+              <h2 id="project-modal-title" style={{ fontSize: '1.5rem', fontWeight: 800, color: '#18181B', margin: 0 }}>
                 {project.title}
               </h2>
             </div>
@@ -134,7 +137,9 @@ export default function ProjectModal({ project, onClose }) {
             >
               <img
                 src={project.img}
-                alt={project.alt || project.title}
+                alt={project.alt || `${project.title} project preview`}
+                loading="lazy"
+                decoding="async"
                 style={{ width: '100%', height: '100%', objectFit: 'contain' }}
               />
             </div>
@@ -151,7 +156,7 @@ export default function ProjectModal({ project, onClose }) {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', color: '#DC2626' }}>
                   <AlertCircle size={18} />
-                  <span style={{ fontWeight: 700, fontSize: '0.9rem' }}>The Friction / Problem</span>
+                  <span style={{ fontWeight: 700, fontSize: '0.9rem' }}>The Problem</span>
                 </div>
                 <p style={{ color: '#52525B', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
                   {project.problem || project.desc}
@@ -168,7 +173,7 @@ export default function ProjectModal({ project, onClose }) {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', color: '#9A5B32' }}>
                   <CheckCircle2 size={18} />
-                  <span style={{ fontWeight: 700, fontSize: '0.9rem' }}>The Engineering Solution</span>
+                  <span style={{ fontWeight: 700, fontSize: '0.9rem' }}>What I Built</span>
                 </div>
                 <p style={{ color: '#52525B', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
                   {project.solution || project.desc}
@@ -188,7 +193,7 @@ export default function ProjectModal({ project, onClose }) {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', color: '#18181B' }}>
                   <Layers size={18} />
-                  <span style={{ fontWeight: 700, fontSize: '0.9rem' }}>Architectural Stack & Flow</span>
+                  <span style={{ fontWeight: 700, fontSize: '0.9rem' }}>Technology & Architecture</span>
                 </div>
                 <p style={{ color: '#52525B', fontSize: '0.92rem', lineHeight: 1.6, fontFamily: 'monospace', margin: 0 }}>
                   {project.architecture}
@@ -200,7 +205,7 @@ export default function ProjectModal({ project, onClose }) {
             {project.highlights && (
               <div>
                 <h4 style={{ fontSize: '1rem', fontWeight: 700, color: '#18181B', marginBottom: '0.75rem' }}>
-                  Technical Highlights & Deliverables
+                  Key Features & Implementation
                 </h4>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                   {project.highlights.map((highlight, idx) => (
@@ -249,7 +254,7 @@ export default function ProjectModal({ project, onClose }) {
                     borderRadius: '0.5rem'
                   }}
                 >
-                  <Lock size={15} /> Confidential Enterprise System — Architecture Protected
+                  <Lock size={15} /> Confidential project — details limited
                 </div>
               ) : (
                 <>
