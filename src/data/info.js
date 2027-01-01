@@ -33,9 +33,9 @@ export const EXP = [
     location: "Karachi, Sindh, Pakistan",
     type: "Industry Role",
     desc: [
-      "Supporting Alternate Delivery Channels (ADC) and card operations to ensure smooth banking services.",
-      "Assisting in User Acceptance Testing (UAT), Change Requests (CR), and Business Requirement Documentation (BRD) for system enhancements.",
-      "Monitoring operational processes, resolving transaction-related issues, and coordinating with cross-functional teams."
+      "Support day-to-day Alternate Delivery Channels (ADC) and card operations within a banking environment.",
+      "Contribute to User Acceptance Testing (UAT), Change Requests (CR), and Business Requirements Documentation (BRD) for system enhancements.",
+      "Monitor operational workflows, help resolve transaction-related issues, and coordinate with relevant teams."
     ],
     skills: ["ADC Operations", "Card Operations", "UAT", "Change Requests", "BRD"]
   },
