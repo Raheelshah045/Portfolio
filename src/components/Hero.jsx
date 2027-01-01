@@ -27,8 +27,8 @@ export default function Hero({ onOpenContact }) {
     'Software Developer',
     'Full-Stack Developer',
     'Automation Engineer',
-    'Solution Architect',
-    'AI Integration Specialist'
+    'AI Integration & Automation',
+    'Banking Technology'
   ], []);
 
   const [roleIdx, setRoleIdx] = useState(0);
@@ -301,8 +301,8 @@ export default function Hero({ onOpenContact }) {
               margin: 0
             }}
           >
-            Building high-performance software products, intelligent automation workflows, and resilient digital architectures.
-            Combining computer science principles with real-world enterprise banking discipline at United Bank Limited.
+            I turn practical problems into useful software, intelligent automation, and AI-powered workflows.
+            I bring together computer science, hands-on product development, and experience in banking operations at UBL.
           </p>
 
           {/* Action Buttons in Refined Neutral Styling */}
@@ -327,7 +327,7 @@ export default function Hero({ onOpenContact }) {
               }}
             >
               <Layers size={18} />
-              Explore Projects
+              Explore My Work
             </button>
 
             <button
