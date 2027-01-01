@@ -8,14 +8,14 @@ export default function Education() {
   return (
     <Section id="education">
       <SectionTitle
-        subtitle="ACADEMIC FOUNDATION & FORMAL ACCREDITATIONS"
-        title="Education & Qualifications"
+        subtitle="ACADEMIC BACKGROUND & LEARNING"
+        title="Education"
       />
 
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
           gap: '1.75rem'
         }}
       >
@@ -63,7 +63,9 @@ export default function Education() {
                     >
                       <img
                         src={item.logo}
-                        alt={item.inst}
+                        alt={`${item.inst} logo`}
+                        loading="lazy"
+                        decoding="async"
                         style={{
                           width: '100%',
                           height: '100%',
