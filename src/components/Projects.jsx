@@ -208,7 +208,7 @@ export default function Projects() {
                 {/* Deep Dive Modal Trigger */}
                 <button
                   onClick={() => setActiveModalProject(p)}
-                  aria-label={`Inspect ${p.title} architecture and technical deep dive`}
+                  aria-label={`View ${p.title} project details`}
                   style={{
                     display: 'flex',
                     alignItems: 'center',
@@ -233,7 +233,7 @@ export default function Projects() {
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
-                  <Eye size={14} /> Technical View
+                  <Eye size={14} /> Project Details
                 </button>
 
                 {/* External Links / Confidential Badge */}
@@ -264,6 +264,7 @@ export default function Projects() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`${p.title} source code repository`}
+                          title="View source code"
                           style={{
                             padding: '0.45rem',
                             borderRadius: '0.5rem',
@@ -288,12 +289,13 @@ export default function Projects() {
                         </a>
                       )}
 
-                      {(p.link || p.links?.live) && (
+                      {(p.link || p.links?.live) && (p.link || p.links?.live) !== (p.github || p.links?.code) && (
                         <a
                           href={p.link || p.links.live}
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`${p.title} live system`}
+                          title="Open live demo"
                           style={{
                             padding: '0.45rem',
                             borderRadius: '0.5rem',
