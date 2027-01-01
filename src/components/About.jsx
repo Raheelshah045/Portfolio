@@ -115,7 +115,7 @@ export default function About() {
                     {INFO.name}
                   </div>
                   <div style={{ color: '#9A5B32', fontSize: '0.74rem', fontWeight: 600 }}>
-                    Software & Automation Engineer
+                    Software Developer & Automation
                   </div>
                 </div>
 
