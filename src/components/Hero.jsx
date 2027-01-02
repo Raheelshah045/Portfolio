@@ -2,6 +2,7 @@ import React, { useRef, useState, useEffect, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowDown, Github, Linkedin, MessageCircle, Layers, Mail, Play, RotateCcw } from 'lucide-react';
 import { INFO } from '../data/info';
+import HeroNetwork from './HeroNetwork';
 
 /**
  * Hero Component (Seamless Video Stage & Right-Anchored Full-Body Composition)
@@ -147,6 +148,7 @@ export default function Hero({ onOpenContact }) {
     <section ref={heroRef} id="home" className="hero-stage-container">
       {/* Ambient Floor Light (Native continuation of studio atmosphere) */}
       <div className="hero-ambient-spotlight" aria-hidden="true" />
+      <HeroNetwork />
 
       {/* 
         Hero Video Stage Anchor:
