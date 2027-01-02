@@ -127,6 +127,8 @@ export default function Projects() {
                   <img
                     src={p.img}
                     alt={p.alt || p.title}
+                    loading="lazy"
+                    decoding="async"
                     style={{
                       width: '100%',
                       height: '100%',
