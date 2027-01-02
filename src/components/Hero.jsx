@@ -44,6 +44,7 @@ export default function Hero({ onOpenContact }) {
 
     const currentRole = roles[roleIdx];
     const typingSpeed = isDeleting ? 38 : 75;
+    let pauseTimer;
 
     const timer = setTimeout(() => {
       if (!isDeleting && charIdx < currentRole.length) {
@@ -51,14 +52,17 @@ export default function Hero({ onOpenContact }) {
       } else if (isDeleting && charIdx > 0) {
         setCharIdx(charIdx - 1);
       } else if (!isDeleting && charIdx === currentRole.length) {
-        setTimeout(() => setIsDeleting(true), 2100);
+        pauseTimer = setTimeout(() => setIsDeleting(true), 2100);
       } else if (isDeleting && charIdx === 0) {
         setIsDeleting(false);
         setRoleIdx((prev) => (prev + 1) % roles.length);
       }
     }, typingSpeed);
 
-    return () => clearTimeout(timer);
+    return () => {
+      clearTimeout(timer);
+      if (pauseTimer) clearTimeout(pauseTimer);
+    };
   }, [charIdx, isDeleting, roleIdx, roles]);
 
   // Viewport Intersection Monitoring (Never autoplays on mount; pauses when scrolled away,
