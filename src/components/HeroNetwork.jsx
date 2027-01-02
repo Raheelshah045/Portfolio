@@ -133,7 +133,8 @@ export default function HeroNetwork() {
       camera.updateProjectionMatrix();
       renderer.setSize(width, height, false);
       // Keep the globe around the person/video, away from the headline.
-      globe.position.set(width * (isMobile ? 0.12 : 0.225) / 10, isMobile ? -0.15 : 0.05, 0);
+      const visibleWorldWidth = 2 * 10 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.aspect;
+      globe.position.set(visibleWorldWidth * (isMobile ? 0.02 : 0.225), isMobile ? -0.15 : 0.05, 0);
       globe.scale.setScalar(isMobile ? 0.76 : 1);
       renderer.render(scene, camera);
     };
